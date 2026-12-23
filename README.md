@@ -22,8 +22,9 @@ supersampled and downscaled for clean edges) and shipped as `entry.png`;
 python3 main.py
 ```
 
-That writes `/output/entry.png`. To redraw the artwork from source (needs
-Pillow): `python3 draw.py`.
+That writes `/output/entry.png` (1024×1024 PNG, well under the 1 MiB gate).
+To redraw the artwork from source (needs Pillow): `python3 draw.py`, which
+renders at 2048×2048 and downscales for clean edges.
 
 ---
 
