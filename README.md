@@ -16,6 +16,15 @@ supersampled and downscaled for clean edges) and shipped as `entry.png`;
 `main.py` uses only the standard library to copy it to `/output/entry.png`
 (1024×1024, under the 1 MiB gate).
 
+## Picture description (alt text)
+
+An orange tabby cat sits upright on a warm kitchen table, front paws neatly
+together, staring at the viewer with wide, innocent eyes. Beside it a teal
+coffee mug lies on its side, coffee spilling across the table with steam
+still curling up. A trail of coffee paw prints leads from the puddle
+directly to the cat's own damp paw — the culprit is obvious, and so is the
+denial.
+
 ## Run it
 
 ```sh
